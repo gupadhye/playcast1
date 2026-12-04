@@ -79,7 +79,7 @@ Verdicts: **8+ Great · 6+ Good · 4+ Meh · below 4 Skip it**
 Requires [uv](https://docs.astral.sh/uv/) (it installs Python 3.12 automatically). No API keys: all data sources are free.
 
 ```bash
-git clone https://github.com/gupadhye/playcast.git
+git clone https://github.com/gupadhye/playcast1.git
 cd playcast
 uv sync
 uv run pytest           # run the test suite
